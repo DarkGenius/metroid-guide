@@ -1,0 +1,22 @@
+ncommon_search_config({
+  recommend_words: [
+    "マリオ",
+    "ドンキーコング",
+    "ゼルダの伝説",
+    "どうぶつの森",
+    "スプラトゥーン",
+    "ピクミン",
+    "ポケモン",
+    "星のカービィ",
+    "ひみつ展",
+    "Drag x Drive",
+    "開発者に訊きました",
+    "Nintendo Switch 2",
+    "Nintendo Switch",
+    "ニンテンドーアカウント",
+    "Nintendo Switch Online",
+    "Nintendo Classics",
+    "みまもり Switch",
+    "Nintendo Today!",
+  ]
+});
